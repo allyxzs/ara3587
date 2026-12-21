@@ -1,0 +1,10 @@
+name: ara3587
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Backup & Photo Archive Storage Estimator — estimates cards and backups for archived photos: gigabytes, per-card load and archive total (ARA 3587, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3587:
+    main: src/main.cr
