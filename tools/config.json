@@ -1,0 +1,33 @@
+{
+ "n": 3587,
+ "name": "Backup & Photo Archive Storage Estimator",
+ "function": "estimates cards and backups for archived photos: gigabytes, per-card load and archive total",
+ "palette": "#94a3b8",
+ "layout": "grid",
+ "port": 35870,
+ "defaults": [
+  1000.0,
+  30.0,
+  2.0,
+  2.0
+ ],
+ "result": [
+  30.0,
+  15.0,
+  2133.33,
+  90.0
+ ],
+ "inputs": [
+  "Frames / photos",
+  "MB per frame",
+  "Cards",
+  "Backup copies"
+ ],
+ "outputs": [
+  "Total size (GB)",
+  "GB per card",
+  "Frames per 64 GB card",
+  "Archive total with backups (GB)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"16\" y=\"38\" width=\"88\" height=\"58\" rx=\"6\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"8\"/><path d=\"M16 38 L28 18 H92 L104 38 M44 66 H76\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"7\"/></svg>"
+}
